@@ -2,7 +2,7 @@
 
 # The SQL Linter for Humans
 
-[![ReadTheDocs](https://img.shields.io/readthedocs/sqlfluff?style=flat-square&logo=Read%20the%20Docs)](https://sqlfluff.readthedocs.io)
+[![Documentation](https://img.shields.io/badge/docs-docs.sqlfluff.com-blue?style=flat-square)](https://docs.sqlfluff.com)
 
 **SQLFluff** is a dialect-flexible and configurable SQL linter. Designed
 with ELT applications in mind, **SQLFluff** also works with Jinja templating
